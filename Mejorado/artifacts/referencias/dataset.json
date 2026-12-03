@@ -1,0 +1,27 @@
+{
+  "nombre": "Fashion-MNIST",
+  "fuente": "Zalando Research vía tf.keras.datasets.fashion_mnist",
+  "url_oficial": "https://github.com/zalandoresearch/fashion-mnist",
+  "sha256_train": "2e487a6c89124f78f2d7521542223cafe96f7123c3ca13d447772ac6ecbb3012",
+  "sha256_test": "c867c93ff95360594e8ec3287995350b824dd110b11595c0e13d5423f621867a",
+  "train_original": 60000,
+  "test_original": 10000,
+  "split_usado": {
+    "train": 48000,
+    "validation": 12000,
+    "test": 10000,
+    "metodo": "train_test_split(test_size=0.20, random_state=42, stratify=y_train_original)"
+  },
+  "clases": [
+    "Camiseta/top",
+    "Pantalón",
+    "Suéter",
+    "Vestido",
+    "Abrigo",
+    "Sandalia",
+    "Camisa",
+    "Zapatilla",
+    "Bolso",
+    "Botín"
+  ]
+}

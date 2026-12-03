@@ -1,0 +1,75 @@
+{
+  "Camiseta/top": {
+    "precision": 0.8651804670912951,
+    "recall": 0.815,
+    "f1-score": 0.839340885684861,
+    "support": 1000.0
+  },
+  "Pantalón": {
+    "precision": 0.9979253112033195,
+    "recall": 0.962,
+    "f1-score": 0.9796334012219959,
+    "support": 1000.0
+  },
+  "Suéter": {
+    "precision": 0.8860045146726863,
+    "recall": 0.785,
+    "f1-score": 0.8324496288441146,
+    "support": 1000.0
+  },
+  "Vestido": {
+    "precision": 0.8747591522157996,
+    "recall": 0.908,
+    "f1-score": 0.8910696761530913,
+    "support": 1000.0
+  },
+  "Abrigo": {
+    "precision": 0.7756686798964625,
+    "recall": 0.899,
+    "f1-score": 0.8327929597035665,
+    "support": 1000.0
+  },
+  "Sandalia": {
+    "precision": 0.984646878198567,
+    "recall": 0.962,
+    "f1-score": 0.9731917046029337,
+    "support": 1000.0
+  },
+  "Camisa": {
+    "precision": 0.6831194471865746,
+    "recall": 0.692,
+    "f1-score": 0.6875310481867859,
+    "support": 1000.0
+  },
+  "Zapatilla": {
+    "precision": 0.9291866028708134,
+    "recall": 0.971,
+    "f1-score": 0.9496332518337408,
+    "support": 1000.0
+  },
+  "Bolso": {
+    "precision": 0.9808467741935484,
+    "recall": 0.973,
+    "f1-score": 0.9769076305220884,
+    "support": 1000.0
+  },
+  "Botín": {
+    "precision": 0.9705284552845529,
+    "recall": 0.955,
+    "f1-score": 0.9627016129032258,
+    "support": 1000.0
+  },
+  "accuracy": 0.8922,
+  "macro avg": {
+    "precision": 0.8947866282813619,
+    "recall": 0.8921999999999999,
+    "f1-score": 0.8925251799656404,
+    "support": 10000.0
+  },
+  "weighted avg": {
+    "precision": 0.8947866282813618,
+    "recall": 0.8922,
+    "f1-score": 0.8925251799656404,
+    "support": 10000.0
+  }
+}

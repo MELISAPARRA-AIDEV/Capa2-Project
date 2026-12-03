@@ -1,0 +1,29 @@
+{
+  "MLP_baseline": {
+    "val_loss": 0.3762117922306061,
+    "val_accuracy": 0.8697500228881836,
+    "val_f1_macro": 0.8711384882156741,
+    "parametros": 50890,
+    "tiempo_entrenamiento_segundos": 7.15,
+    "mejor_epoca_val_loss": 4,
+    "epochs_ejecutadas": 4
+  },
+  "CNN_docente": {
+    "val_loss": 0.3198896646499634,
+    "val_accuracy": 0.8804166913032532,
+    "val_f1_macro": 0.8809173747905896,
+    "parametros": 56714,
+    "tiempo_entrenamiento_segundos": 20.08,
+    "mejor_epoca_val_loss": 4,
+    "epochs_ejecutadas": 4
+  },
+  "CNN_EXP02": {
+    "val_loss": 0.37211304903030396,
+    "val_accuracy": 0.8634999990463257,
+    "val_f1_macro": 0.8616449130340025,
+    "parametros": 27562,
+    "tiempo_entrenamiento_segundos": 15.45,
+    "mejor_epoca_val_loss": 4,
+    "epochs_ejecutadas": 4
+  }
+}

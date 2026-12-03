@@ -1,0 +1,50 @@
+{
+  "id_experimento": "EXP-01",
+  "nombre_modelo": "MLP_baseline",
+  "arquitectura": "Flatten → Dense(64, relu) → Dense(10, softmax)",
+  "filtros_1": null,
+  "filtros_2": null,
+  "dataset": "Zalando Research Fashion-MNIST (vía tf.keras.datasets.fashion_mnist)",
+  "fuente_dataset": "https://github.com/zalandoresearch/fashion-mnist",
+  "sha256_imagenes_train_original": "2e487a6c89124f78f2d7521542223cafe96f7123c3ca13d447772ac6ecbb3012",
+  "sha256_imagenes_test_original": "c867c93ff95360594e8ec3287995350b824dd110b11595c0e13d5423f621867a",
+  "train_ejemplos": 48000,
+  "validation_ejemplos": 12000,
+  "test_ejemplos": 10000,
+  "semilla": 42,
+  "learning_rate": 0.001,
+  "batch_size": 128,
+  "epochs_max": 4,
+  "epochs_ejecutadas": 4,
+  "mejor_epoca_val_loss": 4,
+  "early_stopping": {
+    "monitor": "val_loss",
+    "patience": 2,
+    "restore_best_weights": true
+  },
+  "optimizador": "Adam",
+  "loss": "sparse_categorical_crossentropy",
+  "parametros_entrenables": 50890,
+  "tiempo_entrenamiento_segundos": 7.15,
+  "fecha_utc": "2026-12-03T18:01:39.194797+00:00",
+  "clases": [
+    "Camiseta/top",
+    "Pantalón",
+    "Suéter",
+    "Vestido",
+    "Abrigo",
+    "Sandalia",
+    "Camisa",
+    "Zapatilla",
+    "Bolso",
+    "Botín"
+  ],
+  "versiones": {
+    "python": "3.12.10",
+    "tensorflow": "2.22.0",
+    "numpy": "2.5.5",
+    "scikit_learn": "1.9.1",
+    "sistema": "Windows-11-10.0.26300-SP0",
+    "semilla": 42
+  }
+}

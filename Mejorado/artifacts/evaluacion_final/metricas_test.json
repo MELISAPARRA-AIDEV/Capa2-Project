@@ -1,0 +1,10 @@
+{
+  "modelo_seleccionado": "CNN_EXP04",
+  "criterio_seleccion": "menor_val_loss",
+  "val_loss_del_seleccionado": 0.2791334092617035,
+  "test_loss": 0.3013237714767456,
+  "test_accuracy": 0.8921999931335449,
+  "test_f1_macro": 0.8925251799656404,
+  "semilla": 42,
+  "ruta_modelo": "artifacts\\EXP-04\\modelo.keras"
+}

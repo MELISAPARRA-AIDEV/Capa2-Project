@@ -1,0 +1,9 @@
+{
+  "val_loss": 0.29024001955986023,
+  "val_accuracy": 0.8926666378974915,
+  "val_f1_macro": 0.8923979580805594,
+  "parametros": 121930,
+  "tiempo_entrenamiento_segundos": 37.55,
+  "mejor_epoca_val_loss": 4,
+  "epochs_ejecutadas": 4
+}
