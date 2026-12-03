@@ -1,12 +1,12 @@
 {
   "MLP_baseline": {
-    "val_loss": 0.34476274251937866,
-    "val_accuracy": 0.8776666522026062,
+    "val_loss": 0.3773743212223053,
+    "val_accuracy": 0.8692499995231628,
     "parametros": 50890
   },
   "CNN": {
-    "val_loss": 0.3059881329536438,
-    "val_accuracy": 0.8868333101272583,
+    "val_loss": 0.32753732800483704,
+    "val_accuracy": 0.8797500133514404,
     "parametros": 56714
   }
 }

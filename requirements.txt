@@ -5,3 +5,4 @@ matplotlib
 pillow
 roboflow
 python-dotenv
+mlflow>=3,<4

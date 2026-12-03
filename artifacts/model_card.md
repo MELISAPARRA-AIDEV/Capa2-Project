@@ -4,14 +4,14 @@
 Ejercicio educativo de clasificación de 10 categorías de prendas de Fashion-MNIST.
 
 ## Dataset
-Zalando Research Fashion-MNIST vía Keras. Entrenamiento: 54000;
-validación: 6000; test: 10000 ejemplos.
+Zalando Research Fashion-MNIST vía Keras. Entrenamiento: 48000;
+validación: 12000; test: 10000 ejemplos.
 
 ## Modelo y selección
 Modelo elegido: CNN. Criterio: menor pérdida de validación.
 
 ## Resultado final (test)
-Accuracy: 0.8779. F1 macro: 0.8772.
+Accuracy: 0.8757. F1 macro: 0.8751.
 
 ## Entrada/salida
 Entrada: arreglo float32 (28,28,1) normalizado entre 0 y 1.
